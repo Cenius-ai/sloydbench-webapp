@@ -1,0 +1,2 @@
+# Test-only dependencies. The tool itself needs nothing beyond the stdlib.
+pytest==8.4.2
