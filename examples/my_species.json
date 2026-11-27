@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "species": [
+    {
+      "name": "Hazel (Common)",
+      "tangential": 6.2,
+      "radial": 3.4,
+      "longitudinal": 0.2,
+      "note": "Coppice staple for hurdles, hoops and chair legs; steady and forgiving to rive.",
+      "source": "User override"
+    },
+    {
+      "name": "Oak (European)",
+      "tangential": 9.4,
+      "radial": 4.6,
+      "longitudinal": 0.4,
+      "note": "Local yard figure for slow-grown British oak: a little less movement than the trade average.",
+      "source": "User override"
+    }
+  ]
+}

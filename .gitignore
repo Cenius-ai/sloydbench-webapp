@@ -1,0 +1,27 @@
+# SloydBench stores its data under $SLOYDBENCH_HOME (default ~/.sloydbench)
+.sloydbench/
+logs.json
+logs.json.bak
+species_override.json
+species_override.json.bak
+
+# Python build/run artefacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.eggs/
+.pytest_cache/
+.venv/
+venv/
+
+# Editor / OS noise
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Local env files (this tool needs none; keep them out anyway)
+.env
+.env.local

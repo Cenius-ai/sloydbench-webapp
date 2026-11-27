@@ -1,0 +1,17 @@
+# SloydBench has no runtime dependencies.
+#
+# The tool itself is a single file (sloydbench.py) that imports only the Python
+# standard library (argparse, json, os, sys, re, difflib, datetime, tempfile,
+# unicodedata, pathlib), so this file intentionally installs nothing.
+#
+# The test runner is declared in pyproject.toml under
+# [project.optional-dependencies].test and pinned in requirements-dev.txt. It is
+# optional: `python3 -m unittest -q` runs the same suite with no install at all.
+#
+#     pip install -r requirements-dev.txt
+#
+# install.sh never contacts a package index: it installs this project with
+# `pip install --no-index --no-build-isolation --no-deps -e .` so that building and
+# running SloydBench needs no network access.
+#
+# Python 3.9 or newer is required; 3.11 is what this build is verified against.

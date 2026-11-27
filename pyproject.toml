@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sloydbench"
+version = "1.0.0"
+description = "SloydBench - green woodworking project log, joint reference and shrinkage maths"
+readme = "README.md"
+requires-python = ">=3.9"
+keywords = ["woodworking", "green wood", "joinery", "shrinkage", "cli"]
+classifiers = [
+    "Environment :: Console",
+    "Intended Audience :: End Users/Desktop",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Topic :: Utilities",
+]
+# SloydBench has no runtime dependencies: the standard library is enough.
+dependencies = []
+
+[project.optional-dependencies]
+test = ["pytest==8.4.2"]
+
+[project.scripts]
+sloydbench = "sloydbench:main"
+
+[tool.setuptools]
+py-modules = ["sloydbench"]
+
+[tool.pytest.ini_options]
+testpaths = ["test_sloydbench.py"]
+addopts = "-q"
