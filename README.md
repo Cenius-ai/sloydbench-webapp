@@ -74,7 +74,7 @@ See [`INSTALL.md`](INSTALL.md) for full setup and usage instructions.
 
 ## Architecture
 
-Everything runs out of the box: a Full-stack app codebase (25 files). One command (`./install.sh`) covers dependency setup and demo-data seeding. Top-level layout: `examples/`. See [`INSTALL.md`](INSTALL.md) for complete setup instructions.
+Everything runs out of the box: a Full-stack app codebase (15 files). One command (`./install.sh`) covers dependency setup and demo-data seeding. Top-level layout: `examples/`. See [`INSTALL.md`](INSTALL.md) for complete setup instructions.
 
 ## FAQ
 
